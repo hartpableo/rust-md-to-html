@@ -58,6 +58,7 @@ fn main() {
         :where(h1, h2, h3, h4, h5, h6) {{letter-spacing: 0.02em}}
         :where(table, th, td) {{border: 1px solid #000;}}
         :where(th, td) {{padding: .25em;}}
+        :where(blockquote) {{padding: 1rem 2.5rem; border: 5px solid rgba(0, 0, 0, .57); margin: 0 1rem; background-color: rgba(0, 0, 0, .05);}}
   </style>
 </head>
 "#,
