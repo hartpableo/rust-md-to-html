@@ -11,8 +11,6 @@ use pulldown_cmark::Options;
 fn main() {
     let args: Vec<String> = env::args().collect();
 
-    // TODO: Support heading IDs
-
     if args.len() < 2 {
         println!("Not enough arguments");
         process::exit(1);
@@ -34,6 +32,7 @@ fn main() {
     let mut options: Options = Options::empty();
     options.insert(Options::ENABLE_STRIKETHROUGH);
     options.insert(Options::ENABLE_TABLES);
+    options.insert(Options::ENABLE_HEADING_ATTRIBUTES);
 
     let parser = pulldown_cmark::Parser::new_ext(&md_content.as_str(), options);
     let mut html_output = String::new();
