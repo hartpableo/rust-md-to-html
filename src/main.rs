@@ -11,6 +11,8 @@ use pulldown_cmark::Options;
 fn main() {
     let args: Vec<String> = env::args().collect();
 
+    // TODO: Support heading IDs
+
     if args.len() < 2 {
         println!("Not enough arguments");
         process::exit(1);
